@@ -32,7 +32,7 @@ setup(
         "idna==3.7",
         "python-dateutil==2.8.1",
         "pytz==2020.1",
-        "requests==2.32.4",
+        "requests==2.33.0",
         "urllib3==2.6.3",
     ],
     test_suite="nose.collector",
