@@ -29,7 +29,7 @@ setup(
         "backoff==1.10.0",
         "certifi==2024.7.4",
         "chardet==3.0.4",
-        "idna==3.7",
+        "idna==3.15",
         "python-dateutil==2.8.1",
         "pytz==2020.1",
         "requests==2.32.4",
