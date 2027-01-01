@@ -27,7 +27,7 @@ setup(
     zip_safe=True,
     install_requires=[
         "backoff==1.10.0",
-        "certifi==2024.7.4",
+        "certifi==2026.10.18",
         "chardet==3.0.4",
         "idna==3.7",
         "python-dateutil==2.8.1",
